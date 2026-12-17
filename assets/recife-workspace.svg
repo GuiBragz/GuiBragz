@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-labelledby="title desc">
+  <title id="title">Guilherme Braga — desenvolvedor de software</title>
+  <desc id="desc">Ilustração animada de uma mesa de desenvolvimento com vista imaginária para o Recife ao anoitecer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d2b"/><stop offset="1" stop-color="#1c3540"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#233555"/><stop offset=".62" stop-color="#b27779"/><stop offset="1" stop-color="#e7a37d"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#182a3e"/><stop offset="1" stop-color="#14212b"/></linearGradient>
+    <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#91b7b9" opacity=".17"/></pattern>
+    <clipPath id="frame"><rect width="900" height="292" rx="16"/></clipPath>
+    <clipPath id="window"><rect x="604" y="25" width="252" height="157" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="292" fill="url(#bg)"/>
+    <rect width="900" height="292" fill="url(#dots)"/>
+    <path d="M0 1H900" stroke="#526d73" opacity=".65"/>
+    <circle cx="908" cy="315" r="240" fill="#153b43" opacity=".45"/>
+    <path d="M484 0V292" stroke="#51717a" opacity=".3" stroke-dasharray="2 6"/>
+    <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+      <g transform="translate(38 37)">
+        <rect x="0" y="0" width="30" height="30" rx="7" fill="#72dec4"/>
+        <path d="M11 9l-6 6 6 6M19 9l6 6-6 6" fill="none" stroke="#102d31" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="42" y="20" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#aac3c5" letter-spacing=".5">@GuiBragz</text>
+      </g>
+      <text x="38" y="124" font-size="48" font-weight="750" fill="#f4f0e7" letter-spacing="-1.9">Guilherme</text>
+      <text x="38" y="176" font-size="48" font-weight="750" fill="#76dec6" letter-spacing="-1.9">Braga<tspan fill="#f4ad81">.</tspan></text>
+      <text x="41" y="208" font-size="17" font-weight="500" fill="#dbe8e5">Desenvolvedor de software · Web &amp; Mobile</text>
+      <path d="M41 227H455" stroke="#527278" stroke-opacity=".65"/>
+      <g transform="translate(43 248)">
+        <path d="M6 0a6 6 0 0 0-6 6c0 4 6 9 6 9s6-5 6-9a6 6 0 0 0-6-6Z" fill="none" stroke="#f4ad81" stroke-width="1.5"/>
+        <circle cx="6" cy="6" r="2" fill="#f4ad81"/>
+        <text x="20" y="11" font-size="13" fill="#b4cbcb">Pernambuco, Brasil</text>
+      </g>
+    </g>
+    <!-- Janela: uma cidade imaginária à beira do rio -->
+    <rect x="596" y="17" width="268" height="173" rx="10" fill="#0c1722" stroke="#50656c" stroke-width="2"/>
+    <g clip-path="url(#window)">
+      <rect x="604" y="25" width="252" height="157" fill="url(#sky)"/>
+      <circle cx="809" cy="57" r="15" fill="#ffdcac" opacity=".9"/>
+      <g fill="#f9e0cb">
+        <circle cx="631" cy="41" r="1.7"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/></circle>
+        <circle cx="684" cy="55" r="1.5"><animate attributeName="opacity" values=".8;.2;.8" dur="5s" repeatCount="indefinite"/></circle>
+        <circle cx="753" cy="36" r="1.1"/>
+        <circle cx="837" cy="39" r="1.3"><animate attributeName="opacity" values=".25;1;.25" dur="6s" repeatCount="indefinite"/></circle>
+      </g>
+      <g fill="#e4bac0" opacity=".55">
+        <path d="M606 72h25a7 7 0 0 1 13-3 10 10 0 0 1 18 4h19v3h-75z"><animateTransform attributeName="transform" type="translate" values="-11 0;14 0;-11 0" dur="22s" repeatCount="indefinite"/></path>
+        <path d="M700 83h16a7 7 0 0 1 13-3 10 10 0 0 1 17 4h19v2h-65z"><animateTransform attributeName="transform" type="translate" values="5 0;-14 0;5 0" dur="28s" repeatCount="indefinite"/></path>
+      </g>
+      <path d="M604 128h12V99h18v29h13V89h18v39h19V105h13v23h20V91h14v37h22V101h17v27h12V88h16v40h12v-19h22v19h16V99h16v50H604z" fill="#59536b"/>
+      <path d="M604 144v-23h10v-11h20v34h7v-17h17v-12h10v29h10v-41l14-14 14 14v41h11v-12h13v12h10v-21l11-13 11 13v21h12v-31h17v31h10v-22h27v22h15v-33h13v44H604z" fill="#293e51"/>
+      <g fill="#f7c18b" opacity=".8"><path d="M620 118h4v5h-4zM630 126h4v5h-4zM651 132h4v5h-4zM688 108h4v8h-4zM697 120h4v7h-4zM748 129h4v6h-4zM781 121h4v6h-4zM813 130h4v5h-4zM845 117h4v5h-4z"/></g>
+      <rect x="604" y="147" width="252" height="35" fill="#48767c"/>
+      <path d="M604 153h252M604 165h252M604 179h252" stroke="#92a69a" stroke-width="1" opacity=".25"/>
+      <g stroke="#f9c78d" stroke-width="2" opacity=".6" stroke-linecap="round">
+        <path d="M614 157h28m12 9h36m35-9h46m25 13h36m-103 6h24"><animateTransform attributeName="transform" type="translate" values="-4 0;7 0;-4 0" dur="5s" repeatCount="indefinite"/></path>
+      </g>
+      <path d="M604 144h252" stroke="#142b3b" stroke-width="3"/>
+      <path d="M678 144q22-25 44 0m0 0q22-25 44 0m0 0q22-25 44 0" stroke="#192f40" stroke-width="2.5" fill="none"/>
+    </g>
+    <path d="M730 26V182" stroke="#243d4a" stroke-width="4"/>
+    <path d="M603 183H856" stroke="#a2bbb4" stroke-width="2" opacity=".5"/>
+    <!-- Mesa + notebook -->
+    <rect x="512" y="234" width="367" height="13" rx="4" fill="#ac7764"/>
+    <rect x="519" y="247" width="352" height="6" rx="2" fill="#633f3d"/>
+    <path d="M536 253h8l-5 39h-9zm307 0h8l6 39h-9z" fill="#5c4240"/>
+    <ellipse cx="690" cy="241" rx="160" ry="4" fill="#473c3a" opacity=".38"/>
+    <rect x="611" y="120" width="171" height="110" rx="7" fill="#111d27" stroke="#83a4a5" stroke-width="2"/>
+    <rect x="619" y="128" width="155" height="88" rx="3" fill="url(#glass)"/>
+    <rect x="619" y="128" width="155" height="12" rx="3" fill="#334755"/>
+    <g fill="#eeb696"><circle cx="627" cy="134" r="2"/><circle cx="635" cy="134" r="2" fill="#e8ca83"/><circle cx="643" cy="134" r="2" fill="#76dec6"/></g>
+    <rect x="619" y="140" width="20" height="76" fill="#263b46"/>
+    <g fill="#7a9c9d" opacity=".8"><rect x="625" y="148" width="8" height="2"/><rect x="625" y="155" width="8" height="2"/><rect x="625" y="162" width="8" height="2"/><rect x="625" y="169" width="8" height="2"/></g>
+    <g stroke-linecap="round" stroke-width="2.8">
+      <path d="M650 151h30m7 0h18" stroke="#d39dd4"/>
+      <path d="M655 162h17m6 0h34m8 0h25" stroke="#72dec4"/>
+      <path d="M655 173h40m7 0h18" stroke="#91afd7"/>
+      <path d="M650 184h12" stroke="#f1c48e"/>
+      <path d="M650 195h0" stroke="#72dec4"><animate attributeName="d" values="M650 195h0;M650 195h71;M650 195h71;M650 195h0" keyTimes="0;.52;.82;1" dur="7s" repeatCount="indefinite"/></path>
+      <rect x="650" y="191" width="3" height="7" fill="#f4e4ca"><animateTransform attributeName="transform" type="translate" values="0 0;74 0;74 0;0 0" keyTimes="0;.52;.82;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" dur="1.25s" repeatCount="indefinite"/></rect>
+    </g>
+    <circle cx="696" cy="123" r="1.3" fill="#789da1"/>
+    <path d="M610 229h173l16 7q0 4-8 4H602q-8 0-8-4z" fill="#cbd0c7" stroke="#536b73" stroke-width="1.4"/>
+    <rect x="674" y="231" width="44" height="3" rx="1.5" fill="#768e91"/>
+    <!-- Planta -->
+    <path d="M544 216q-19-18-20-39 20 3 24 27M550 211q-2-28 11-41 8 19-6 39M549 212q15-24 31-25-6 20-26 27" fill="#72b39e" stroke="#25574e" stroke-width="1.5"/>
+    <path d="M548 217v-17" stroke="#93c8a4" stroke-width="2"/>
+    <path d="M532 215h33l-6 20h-21z" fill="#e3a17d" stroke="#855e54" stroke-width="1.4"/>
+    <rect x="530" y="212" width="37" height="5" rx="2" fill="#f3c09b"/>
+    <!-- Caneca e vapor -->
+    <g>
+      <path d="M846 219h8q10 0 7 9-3 6-13 5" fill="none" stroke="#e9c6a3" stroke-width="4"/>
+      <rect x="822" y="213" width="26" height="24" rx="4" fill="#e9c6a3"/>
+      <path d="M829 220h11m-11 4h8" stroke="#9e6e62" stroke-width="1.8" stroke-linecap="round"/>
+      <ellipse cx="835" cy="214" rx="12" ry="3" fill="#80594c"/>
+      <g fill="none" stroke="#f1dfc9" stroke-linecap="round" stroke-width="1.5">
+        <path d="M828 207q-5-5 0-10t0-10"><animate attributeName="opacity" values=".15;.8;.15" dur="3.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 3;0 -4;0 3" dur="3.6s" repeatCount="indefinite"/></path>
+        <path d="M839 207q5-5 0-10t0-10"><animate attributeName="opacity" values=".6;.15;.6" dur="4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/></path>
+      </g>
+    </g>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.2" fill="#a3b8b8"><text x="693" y="276" text-anchor="middle">UM POUCO DE CÓDIGO, UM POUCO DE RECIFE.</text></g>
+  </g>
+  <style>@media (prefers-reduced-motion: reduce) { animate, animateTransform { display:none; } }</style>
+</svg>
