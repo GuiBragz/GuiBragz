@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="183" viewBox="0 0 900 183" role="img" aria-labelledby="title">
+<title id="title">Guilherme Braga — Desenvolvimento de Software · Web e Mobile</title>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#102F59"/><stop offset="1" stop-color="#487DC0"/></linearGradient></defs>
+<path fill="url(#blue)" d="M0 0H900V121C750 175 643 180 505 151S207 110 0 173Z"/>
+<path fill="#fff" opacity=".08" d="M0 0H900V97C773 153 639 153 500 129S195 91 0 149Z"/>
+<g fill="#fff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+<animate attributeName="opacity" values="0;1" dur="1.15s" fill="freeze"/>
+<text x="450" y="66" font-size="43" font-weight="700" letter-spacing="-.8">Guilherme Braga</text>
+<text x="450" y="96" font-size="16" font-weight="400">Desenvolvimento de Software · Web e Mobile</text>
+</g>
+</svg>
