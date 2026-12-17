@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-labelledby="title">
+<title id="title">Da ideia ao código, do código à solução.</title>
+<defs>
+  <linearGradient id="base"><stop stop-color="#142533"/><stop offset="1" stop-color="#1d3b40"/></linearGradient>
+  <linearGradient id="track"><stop stop-color="#f4ad81"/><stop offset="1" stop-color="#76dec6"/></linearGradient>
+  <path id="route" d="M75 54H120Q145 54 145 33V30Q145 15 160 15H226Q241 15 241 30V39Q241 54 256 54H321"/>
+</defs>
+<rect width="900" height="108" rx="13" fill="url(#base)"/>
+<g fill="none" stroke="url(#track)" stroke-width="2" stroke-linecap="round">
+<use href="#route" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#route" opacity=".6"/>
+<circle cx="75" cy="54" r="6" stroke="#f4ad81"/><circle cx="321" cy="54" r="6" stroke="#76dec6"/>
+<path d="M70 54h-20m271 0h18" opacity=".4"/>
+</g>
+<g fill="#f4ad81"><circle cx="75" cy="54" r="3"/></g>
+<circle r="4.5" fill="#f7edca"><animateMotion dur="5s" repeatCount="indefinite" path="M75 54H120Q145 54 145 33V30Q145 15 160 15H226Q241 15 241 30V39Q241 54 256 54H321" keyPoints="0;1;1" keyTimes="0;.8;1" calcMode="linear"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.85;1" dur="5s" repeatCount="indefinite"/></circle>
+<g font-family="ui-sans-serif, system-ui, Segoe UI, Arial, sans-serif" fill="#c3d4d3"><text x="75" y="83" text-anchor="middle" font-size="12">ideia</text><text x="193" y="83" text-anchor="middle" font-size="12">código</text><text x="321" y="83" text-anchor="middle" font-size="12">solução</text></g>
+<path d="M367 21V87" stroke="#53777a"/>
+<text x="392" y="47" font-family="ui-sans-serif, system-ui, Segoe UI, Arial, sans-serif" font-size="18" font-weight="650" fill="#f4f0e7">Tecnologia faz sentido quando</text>
+<text x="392" y="71" font-family="ui-sans-serif, system-ui, Segoe UI, Arial, sans-serif" font-size="18" font-weight="650" fill="#76dec6">resolve problemas de verdade.</text>
+</svg>
