@@ -64,12 +64,12 @@ Desenvolvedor de software, graduado em **Análise e Desenvolvimento de Sistemas*
 |---|---|---|
 | Nexcan | Leitor web de QR Codes para atendimento. | [GitHub](https://github.com/GuiBragz/Nexcan) · [Aplicação](https://nexcan.vercel.app/) |
 | Nivro | Gestão financeira pessoal com React Native e NestJS. | [GitHub](https://github.com/GuiBragz/Nivro) |
-| StheNutriCare | Gestão e acompanhamento nutricional. | [GitHub](https://github.com/GuiBragz/Sthe_NutriCare) |
 | Zentry | Produtividade, tarefas e técnica Pomodoro. | [GitHub](https://github.com/GuiBragz/Zentry) · [Aplicação](https://zentry-foco-e-produtividade.vercel.app/) |
 | HexColor | Criação e organização de paletas de cores. | [GitHub](https://github.com/GuiBragz/HexColor) |
 
 ### Outros projetos e iniciativas
 
+- **StheNutriCare:** sistema de gestão e acompanhamento nutricional.
 - **Vayallen:** plataforma de turismo, experiências e hospedagens.
 - **Tirou Quem:** aplicação para organizar amigos secretos.
 - **Control Cash:** sistema financeiro desenvolvido como TCC, aprovado com nota máxima.
