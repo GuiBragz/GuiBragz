@@ -1,81 +1,55 @@
 <p align="center">
-  <img src="./assets/recife-workspace.svg" alt="Guilherme Braga — desenvolvedor de software. Uma mesa de trabalho animada com vista para uma cidade inspirada em Recife." width="100%">
+  <img width="100%" alt="Guilherme Braga — Desenvolvimento de Software" src="https://capsule-render.vercel.app/api?type=waving&color=0:102F59,100:487DC0&height=190&section=header&text=Guilherme%20Braga&fontSize=48&fontColor=ffffff&fontAlignY=31&desc=Desenvolvimento%20de%20Software%20%C2%B7%20Web%20%26%20Mobile&descSize=17&descAlignY=53&animation=fadeIn"/>
 </p>
 
 <p align="center">
-  <a href="https://guibraga.com.br/">Portfólio</a> ·
-  <a href="https://www.linkedin.com/in/guilherme-braga-152a65374/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/guibraga.tech/">Instagram</a> ·
-  <a href="mailto:contatoguilhermebraga16@gmail.com">E-mail</a>
+  <a href="https://guibraga.com.br/"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-254F87?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/guilherme-braga-152a65374/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.instagram.com/guibraga.tech/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-254F87?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="mailto:contatoguilhermebraga16@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-254F87?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-## Prazer, Guilherme.
+## Sobre mim
 
-Sou de Pernambuco e gosto de pegar uma ideia, entender o problema por trás dela e tirar algo do papel. Foi assim que comecei a desenvolver meus próprios projetos e continuo aprendendo a cada aplicação que construo.
+Desenvolvedor de software, graduado em **Análise e Desenvolvimento de Sistemas** e pós-graduado em **Engenharia de Software**. Atualmente estudo DevOps e desenvolvo aplicações web e mobile.
 
-Sou graduado em **Análise e Desenvolvimento de Sistemas** (UNIBRA), pós-graduado em **Engenharia de Software** e atualmente estudo **DevOps** (Anhanguera).
+## Tecnologias
 
-Tenho interesse em desenvolvimento full-stack, arquitetura de software, computação em nuvem, design de interfaces e pesquisa. Gosto de acompanhar um produto de ponta a ponta: da primeira ideia até a publicação.
-
-No momento, estou construindo produtos digitais, aprofundando meus conhecimentos em infraestrutura e aberto a novas oportunidades em tecnologia.
-
-## O que uso para construir
-
-**Linguagens e aplicações**
-
+**Desenvolvimento**
 <p>
-  <img height="36" width="36" alt="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">&nbsp;
-  <img height="36" width="36" alt="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">&nbsp;
-  <img height="36" width="36" alt="Python" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">&nbsp;
-  <img height="36" width="36" alt="HTML5" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">&nbsp;
-  <img height="36" width="36" alt="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">&nbsp;
-  <img height="36" width="36" alt="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">&nbsp;
-  <img height="36" width="36" alt="Next.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg">&nbsp;
-  <img height="36" width="36" alt="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">&nbsp;
-  <img height="36" width="36" alt="NestJS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg">&nbsp;
-  <img height="36" width="36" alt="Bootstrap" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
 </p>
 
-<sub>JavaScript · TypeScript · Python · HTML · CSS · React · React Native · Next.js · Node.js · NestJS · Bootstrap</sub>
-
-**Dados, infraestrutura e design**
-
+**Dados & infraestrutura**
 <p>
-  <img height="36" width="36" alt="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">&nbsp;
-  <img height="36" width="36" alt="MySQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">&nbsp;
-  <img height="36" width="36" alt="SQLite" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg">&nbsp;
-  <img height="36" width="36" alt="Firebase" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg">&nbsp;
-  <img height="36" width="36" alt="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">&nbsp;
-  <img height="36" width="36" alt="Linux" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">&nbsp;
-  <img height="36" width="36" alt="Nginx" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg">&nbsp;
-  <img height="36" width="36" alt="Git" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">&nbsp;
-  <img height="36" width="36" alt="Figma" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-5145CD?style=for-the-badge&logo=figma&logoColor=white"/>
 </p>
 
-<sub>SQL · PostgreSQL · MySQL · SQLite · Firebase · Docker · Linux · Nginx · Git · GitHub · Vercel · Figma</sub>
+## Projetos em destaque
 
-## Coisas que já tirei do papel
+| Projeto | Descrição |
+|---|---|
+| [Nexcan](https://github.com/GuiBragz/Nexcan) | Leitor de QR Codes para atendimento. |
+| [Nivro](https://github.com/GuiBragz/Nivro) | Gestão financeira pessoal. |
+| [Zentry](https://github.com/GuiBragz/Zentry) | Produtividade, organização e foco. |
+| [HexColor](https://github.com/GuiBragz/HexColor) | Criação e organização de paletas de cores. |
+| [StheNutriCare](https://github.com/GuiBragz/Sthe_NutriCare) | Gestão e acompanhamento nutricional. |
 
-| Projeto | O que construí |
-| :--- | :--- |
-| [**Nexcan**](https://github.com/GuiBragz/Nexcan) · [Testar](https://nexcan.vercel.app/) | Leitor web de QR Codes que libera a câmera após a leitura, evitando conflitos com outros sistemas de atendimento. |
-| [**Nivro**](https://github.com/GuiBragz/Nivro) | Aplicativo de gestão financeira pessoal, desenvolvido com React Native e NestJS. |
-| [**Zentry**](https://github.com/GuiBragz/Zentry) · [Testar](https://zentry-foco-e-produtividade.vercel.app/) | Um espaço para organizar tarefas, usar a técnica Pomodoro e manter o foco. |
-| [**HexColor**](https://github.com/GuiBragz/HexColor) | Ferramenta de exploração e organização de paletas para designers e desenvolvedores. |
-| [**StheNutriCare**](https://github.com/GuiBragz/Sthe_NutriCare) | Sistema de acompanhamento nutricional com aplicação mobile, API e banco de dados. |
-
-### Outros projetos e iniciativas
-
-- **Vayallen:** plataforma de experiências, passeios e hospedagens que conecta pessoas a operadores turísticos.
-- **Tirou Quem:** aplicação para organizar amigos secretos, com grupos, restrições de sorteio e interação.
-- **Control Cash:** sistema de gestão financeira desenvolvido como TCC de ADS, aprovado com nota máxima. Foi uma das inspirações para o Nivro.
-
-## Minha atividade por aqui
+<p align="center"><em>Tecnologia faz sentido quando resolve problemas de verdade.</em></p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=GuiBragz&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;locale=pt-br" alt="Estatísticas de Guilherme Braga no GitHub">
-</p>
-
-<p align="center">
-  <img src="./assets/signal.svg" alt="Da ideia ao código, do código à solução. Tecnologia faz sentido quando resolve problemas de verdade." width="100%">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:102F59,100:487DC0&height=85&section=footer"/>
 </p>
