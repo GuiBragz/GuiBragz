@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Guilherme Braga — Desenvolvimento de Software" src="https://capsule-render.vercel.app/api?type=waving&color=0:102F59,100:487DC0&height=190&section=header&text=Guilherme%20Braga&fontSize=48&fontColor=ffffff&fontAlignY=31&desc=Desenvolvimento%20de%20Software%20%C2%B7%20Web%20e%20Mobile&descSize=17&descAlignY=53&animation=fadeIn"/>
+  <img width="100%" alt="Guilherme Braga — Desenvolvimento de Software" src="./assets/header.svg"/>
 </p>
 
 <p align="center">
@@ -51,5 +51,5 @@ Desenvolvedor de software, graduado em **Análise e Desenvolvimento de Sistemas*
 <p align="center"><em>Tecnologia faz sentido quando resolve problemas de verdade.</em></p>
 
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:102F59,100:487DC0&height=85&section=footer"/>
+  <img width="100%" alt="" src="./assets/footer.svg"/>
 </p>
