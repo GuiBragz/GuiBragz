@@ -66,6 +66,7 @@ Desenvolvedor de software, graduado em **Análise e Desenvolvimento de Sistemas*
 | Nivro | Gestão financeira pessoal com React Native e NestJS. | [GitHub](https://github.com/GuiBragz/Nivro) |
 | Zentry | Produtividade, tarefas e técnica Pomodoro. | [GitHub](https://github.com/GuiBragz/Zentry) · [Aplicação](https://zentry-foco-e-produtividade.vercel.app/) |
 | HexColor | Criação e organização de paletas de cores. | [GitHub](https://github.com/GuiBragz/HexColor) |
+| EcoRest | Gestão de estoque de alimentos e redução de desperdício. Projeto open source (React Native, Node.js e SQLite). | [GitHub](https://github.com/GuiBragz/Ecorest) |
 
 ### Outros projetos e iniciativas
 
